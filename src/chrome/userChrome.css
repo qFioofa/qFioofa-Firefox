@@ -1,0 +1,126 @@
+:root {
+  --ya-bg: #000000;
+  --ya-bg-soft: #151515;
+  --ya-bg-raise: #303030;
+  --ya-bg-hover: #505050;
+  --ya-fg: #fafafa;
+  --ya-fg-dim: #a9a9a9;
+  --ya-accent: #ffbe89;
+  --ya-border: #303030;
+
+  --lwt-accent-color: var(--ya-bg) !important;
+  --lwt-text-color: var(--ya-fg) !important;
+  --toolbar-bgcolor: var(--ya-bg-soft) !important;
+  --toolbar-color: var(--ya-fg) !important;
+  --tabpanel-background-color: var(--ya-bg-soft) !important;
+  --toolbarbutton-icon-fill: var(--ya-fg-dim) !important;
+  --toolbarbutton-icon-fill-attention: var(--ya-accent) !important;
+  --lwt-toolbarbutton-hover-background: var(--ya-bg-raise) !important;
+  --lwt-toolbarbutton-active-background: var(--ya-bg-hover) !important;
+  --toolbar-field-background-color: var(--ya-bg) !important;
+  --toolbar-field-color: var(--ya-fg) !important;
+  --toolbar-field-border-color: var(--ya-border) !important;
+  --toolbar-field-focus-background-color: var(--ya-bg-soft) !important;
+  --toolbar-field-focus-color: var(--ya-fg) !important;
+  --lwt-tabs-border-color: var(--ya-bg) !important;
+  --lwt-tab-line-color: var(--ya-accent) !important;
+  --tab-min-height: 28px !important;
+}
+
+.tabbrowser-tab {
+  min-height: var(--tab-min-height) !important;
+}
+.tab-background {
+  border-radius: 4px !important;
+}
+.tabbrowser-tab[selected] .tab-background {
+  background-color: var(--ya-bg-raise) !important;
+}
+.tabbrowser-tab[selected] .tab-label {
+  color: var(--ya-accent) !important;
+}
+.tabbrowser-tab:not([selected]) .tab-label {
+  color: var(--ya-fg-dim) !important;
+}
+
+#nav-bar {
+  --toolbarbutton-inner-padding: 6px !important;
+}
+#urlbar,
+#searchbar {
+  font-size: 0.95em !important;
+}
+#urlbar[breakout][breakout-extend] {
+  top: 4px !important;
+}
+
+#navigator-toolbox,
+#nav-bar {
+  visibility: visible !important;
+  transform: none !important;
+}
+#nav-bar {
+  display: flex !important;
+}
+
+.tab-icon-image,
+.tab-throbber {
+  width: 20px !important;
+  height: 20px !important;
+}
+
+#alltabs-button {
+  display: none !important;
+}
+#pocket-button,
+#save-to-pocket-button {
+  display: none !important;
+}
+.tabbrowser-tab:not(:hover):not([selected]) .tab-close-button {
+  display: none !important;
+}
+.titlebar-spacer {
+  width: 8px !important;
+}
+.browserContainer > findbar {
+  font-size: 0.9em !important;
+}
+
+menupopup,
+panel {
+  --panel-background: var(--ya-bg-soft) !important;
+  --panel-color: var(--ya-fg) !important;
+  --panel-border-color: var(--ya-border) !important;
+}
+menupopup > menuitem,
+menupopup > menu {
+  padding-block: 3px !important;
+}
+menupopup > menuitem[_moz-menuactive] {
+  background-color: var(--ya-bg-raise) !important;
+}
+
+#sidebar-main,
+#vertical-tabs,
+.sidebar-panel {
+  background-color: var(--ya-bg) !important;
+}
+#tabbrowser-tabs[orient="vertical"] {
+  --tab-min-height: 30px !important;
+}
+#tabbrowser-tabs[orient="vertical"] .tabbrowser-tab {
+  margin-inline: 4px !important;
+}
+#tabbrowser-tabs[orient="vertical"] .tab-background {
+  border-radius: 6px !important;
+}
+#sidebar-splitter {
+  border-color: var(--ya-border) !important;
+}
+#vertical-pinned-tabs-container .tabbrowser-tab {
+  --tab-min-height: 28px !important;
+}
+
+#PersonalToolbar {
+  display: none !important;
+}

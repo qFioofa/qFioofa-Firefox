@@ -1,0 +1,21 @@
+/* Wallpaper rule (image url filled in by the deploy script). Imports must come
+ * first, so keep this at the very top of the file. */
+@import url("wallpaper.css");
+
+@-moz-document url("about:blank"), url("about:home"), url("about:newtab") {
+  body { background-color: #000000 !important; }
+  /* Keep the activity-stream search box readable on top of the wallpaper. */
+  .search-wrapper input { background-color: rgba(0, 0, 0, 0.55) !important; }
+}
+
+@-moz-document url-prefix("about:") {
+  :root {
+    --in-content-page-background: #151515 !important;
+    --in-content-page-color: #FAFAFA !important;
+    --in-content-text-color: #FAFAFA !important;
+    --in-content-box-background: #000000 !important;
+    --in-content-border-color: #303030 !important;
+    --in-content-primary-button-background: #FFBE89 !important;
+    --in-content-primary-button-text-color: #151515 !important;
+  }
+}

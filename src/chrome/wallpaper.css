@@ -1,0 +1,8 @@
+/* GENERATED FILE — overwritten by scripts/deploy on every run.
+ *
+ * The deploy script looks for the first image inside the repo's `wallpaper/`
+ * directory, copies it next to this file as `wallpaper.<ext>`, and rewrites the
+ * rule below to point at it. If `wallpaper/` is empty, this stays a no-op and
+ * the new tab / blank pages keep their solid background.
+ *
+ * Drop any image into `wallpaper/` and re-run the deploy script to change it. */
