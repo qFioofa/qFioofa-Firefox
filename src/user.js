@@ -9,7 +9,9 @@ user_pref("startup.homepage_override_url", "");
 user_pref("browser.newtabpage.activity-stream.showSponsored", false);
 user_pref("browser.newtabpage.activity-stream.showSponsoredTopSites", false);
 user_pref("browser.newtabpage.activity-stream.feeds.section.topstories", false);
-user_pref("browser.newtabpage.activity-stream.feeds.topsites", false);
+// Pinned/top sites shown on the new tab page; search box hidden (below).
+user_pref("browser.newtabpage.activity-stream.feeds.topsites", true);
+user_pref("browser.newtabpage.activity-stream.showSearch", false);
 user_pref("browser.newtabpage.activity-stream.section.highlights.includePocket",
 		  false);
 
@@ -98,5 +100,6 @@ user_pref("sidebar.visibility", "always-show");
 // Bookmarks toolbar removed entirely.
 user_pref("browser.toolbars.bookmarks.visibility", "never");
 
-// Custom new tab: page is enabled so the wallpaper can paint, but all
-// activity-stream feeds stay off (set above) for a clean background.
+// Custom new tab: page is enabled so the wallpaper can paint. Top sites
+// (pins) are shown and centered (see userContent.css); the search box and
+// all other activity-stream feeds stay off for a clean background.

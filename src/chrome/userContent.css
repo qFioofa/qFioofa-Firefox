@@ -4,8 +4,16 @@
 
 @-moz-document url("about:blank"), url("about:home"), url("about:newtab") {
   body { background-color: #000000 !important; }
-  /* Keep the activity-stream search box readable on top of the wallpaper. */
-  .search-wrapper input { background-color: rgba(0, 0, 0, 0.55) !important; }
+
+  /* No search box on the new tab page (also disabled via showSearch pref). */
+  .search-wrapper { display: none !important; }
+
+  /* Pinned/top sites: center the grid horizontally and the whole block
+   * vertically on the page so the icons sit in the middle. */
+  main { display: flex !important; flex-direction: column !important;
+         justify-content: center !important; min-height: 90vh !important; }
+  .top-sites-list { justify-content: center !important; }
+  .top-sites .section-title { text-align: center !important; }
 }
 
 @-moz-document url-prefix("about:") {
